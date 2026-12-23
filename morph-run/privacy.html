@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>מילה רצה: מדיניות פרטיות</title>
+    <style>
+      body {
+        font-family:
+          system-ui,
+          -apple-system,
+          'Segoe UI',
+          Arial,
+          sans-serif;
+        background: #fff6ec;
+        color: #1b2140;
+        margin: 0;
+        line-height: 1.65;
+      }
+      main {
+        max-width: 720px;
+        margin: 0 auto;
+        padding: 32px 20px 64px;
+      }
+      h1 {
+        font-size: 1.7rem;
+        margin: 0 0 4px;
+      }
+      h2 {
+        font-size: 1.2rem;
+        margin: 28px 0 6px;
+      }
+      .date {
+        color: #5b6180;
+        margin: 0 0 20px;
+      }
+      ul {
+        padding-inline-start: 22px;
+      }
+      li {
+        margin: 4px 0;
+      }
+      a {
+        color: #c2412a;
+      }
+      hr {
+        border: none;
+        border-top: 2px solid #1b2140;
+        opacity: 0.15;
+        margin: 48px 0;
+      }
+      .en {
+        direction: ltr;
+        text-align: left;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>מילה רצה: מדיניות פרטיות</h1>
+      <p class="date">עודכן ב-23 בדצמבר 2026</p>
+
+      <p>
+        מילה רצה (Morph Run) הוא משחק מילים בעברית ובאנגלית לכל הגילים: ילדים, נוער, מבוגרים
+        ומשפחות. רצים דרך שערים ובוחרים בכל שער את המילה האמיתית. המשחק לא מבקש שם, כתובת, טלפון או
+        תמונה, ואפשר לשחק בו בלי שום חשבון. בעמוד הזה מוסבר איזה מידע עובר מהטלפון, למה, ואיך מוחקים
+        אותו.
+      </p>
+
+      <h2>מה נשמר בטלפון בלבד</h2>
+      <ul>
+        <li>
+          ההתקדמות במשחק: שלבים שהושלמו, כוכבים, מטבעות, אלבום התמונות, השיא בריצה בלי סוף, והגדרות
+          (שפה, צלילים, מוזיקה, רטט).
+        </li>
+        <li>מונים קטנים שקובעים מתי מופיעה פרסומת בין שלבים ומתי מופיעה השורה "לדרג את המשחק".</li>
+        <li>
+          התשובה לשאלה "באיזו שנה נולדתם?" לפני ההתחברות. נשמר רק "מתחת לגיל 13" או "13 ומעלה", לא
+          שנת הלידה.
+        </li>
+      </ul>
+
+      <h2>התחברות (לא חובה, מגיל 13)</h2>
+      <p>
+        שחקנים בני 13 ומעלה יכולים להתחבר עם Apple (באייפון) או עם Google כדי לשמור את ההתקדמות
+        ולקבל אותה בחזרה בטלפון חדש. שחקנים מתחת לגיל 13 לא רואים את אפשרות ההתחברות, וההתקדמות שלהם
+        נשארת בטלפון.
+      </p>
+      <ul>
+        <li>
+          ההתחברות עוברת דרך Firebase Authentication של Google, ששומר מזהה חשבון כדי לזהות את החשבון
+          בכניסה הבאה.
+        </li>
+        <li>
+          בהתחברות עם Google, נשמרים גם השם וכתובת האימייל של חשבון Google. בהתחברות עם Apple, המשחק
+          לא מבקש מ-Apple שם או אימייל.
+        </li>
+        <li>כשמוחקים חשבון שהתחבר עם Apple, המשחק מבטל גם את ההתחברות אצל Apple.</li>
+        <li>
+          העותק של ההתקדמות נשמר ב-Cloud Firestore של Google, בשרת בישראל (תל אביב). רק בעל החשבון
+          יכול לקרוא אותו ולשנות אותו.
+        </li>
+        <li>המשחק עצמו לא שומר את השם או את האימייל, ולא משתמש בהם לשום דבר אחר.</li>
+      </ul>
+
+      <h2>פרסומות</h2>
+      <p>
+        המשחק חינמי ומציג פרסומות דרך Google AdMob: סרטון שהשחקן בוחר לצפות בו (כדי להמשיך אחרי מילה
+        שגויה, או כדי לקבל מטבעות), ולפעמים פרסומת בין שלבים. אף פעם לא באמצע ריצה.
+      </p>
+      <ul>
+        <li>
+          כל הפרסומות מסומנות כמיועדות גם לילדים, בדירוג G (מתאים לכל הגילים), ובלי התאמה אישית לפי
+          תחומי עניין.
+        </li>
+        <li>המשחק לא משתמש במזהה הפרסום של הטלפון (Advertising ID).</li>
+        <li>
+          כדי להציג פרסומת ולספור צפיות ולחיצות, AdMob מקבלת מידע טכני כמו כתובת IP, סוג הטלפון
+          ומערכת ההפעלה, השפה, ופרטי הצפייה בפרסומת. פרטים נוספים במדיניות של Google:
+          <a href="https://policies.google.com/technologies/partner-sites"
+            >איך Google משתמשת במידע מאפליקציות שמשתמשות בשירותים שלה</a
+          >.
+        </li>
+      </ul>
+
+      <h2>סטטיסטיקה ודוחות תקלות</h2>
+      <p>כדי לשפר את המשחק, אנחנו רואים נתונים כלליים בלי לדעת מי השחקן:</p>
+      <ul>
+        <li>
+          Google Analytics for Firebase: אילו שלבים התחילו והושלמו, כוכבים, טעויות, זמן משחק,
+          "להמשיך" אחרי מילה שגויה, פרסומות שהוצגו, ומידע טכני כמו סוג הטלפון, המדינה והשפה. בלי
+          מזהה הפרסום של הטלפון, בלי מזהה המכשיר ובלי התאמה אישית של פרסומות. המשחק לא שולח שמות,
+          אימיילים או טקסט שהקלדתם.
+        </li>
+        <li>
+          Sentry: כשהמשחק נתקע או קורס, נשלח דוח טכני (סוג הטלפון, גרסת המשחק, איפה הייתה התקלה).
+          בלי שם, בלי אימייל, בלי מזהה חשבון, בלי כתובת IP ובלי שם הטלפון.
+        </li>
+      </ul>
+
+      <h2>מה המשחק לא עושה</h2>
+      <ul>
+        <li>אין צ'אט, אין שחקנים אחרים ואין תוכן שגולשים כותבים.</li>
+        <li>אין מיקום, מצלמה, מיקרופון או אנשי קשר.</li>
+        <li>
+          אין מכירה של מידע ואין העברה שלו לאחרים, מלבד השירותים שמתוארים כאן (Google ו-Sentry).
+        </li>
+        <li>אין קניות בכסף אמיתי בגרסה הזאת.</li>
+        <li>דירוג המשחק בחנות לא נותן מטבעות או שום פרס.</li>
+      </ul>
+
+      <h2 id="delete">מחיקת מידע</h2>
+      <ul>
+        <li>
+          במשחק: הגדרות ← שמירת ההתקדמות ← "מחיקת החשבון". החשבון והעותק השמור בו נמחקים מיד.
+          ההתקדמות בטלפון נשארת.
+        </li>
+        <li>
+          בלי גישה למשחק: כתבו לנו ל-<a href="mailto:haphilonigames@gmail.com"
+            >haphilonigames@gmail.com</a
+          >
+          מכתובת האימייל של החשבון, ונמחק אותו תוך 30 יום.
+        </li>
+        <li>מחיקת המשחק מהטלפון מוחקת את כל מה שנשמר בטלפון.</li>
+      </ul>
+
+      <h2>הורים</h2>
+      <p>
+        ילדים מתחת לגיל 13 משחקים בלי חשבון, והמשחק לא אוסף מהם מידע אישי. אם אתם חושבים שילד שלכם
+        התחבר בכל זאת, כתבו לנו ונמחק את החשבון.
+      </p>
+
+      <h2>שינויים ויצירת קשר</h2>
+      <p>
+        אם המדיניות תשתנה, הגרסה החדשה תופיע כאן עם תאריך חדש. שאלות:
+        <a href="mailto:haphilonigames@gmail.com">haphilonigames@gmail.com</a>
+      </p>
+
+      <hr />
+
+      <section class="en" lang="en" dir="ltr">
+        <h1>Morph Run: Privacy Policy</h1>
+        <p class="date">Updated December 23, 2026</p>
+
+        <p>
+          Morph Run (מילה רצה) is a word game in Hebrew and English for all ages: children, teens,
+          adults and families. You run through gates and pick the real word at each one. The game
+          doesn't ask for a name, address, phone number or photo, and it can be played without any
+          account.
+        </p>
+
+        <h2>Kept on the phone only</h2>
+        <ul>
+          <li>
+            Game progress: completed levels, stars, coins, the picture album, the endless-run
+            record, and settings (language, sound, music, vibration).
+          </li>
+          <li>
+            Small counters that decide when an ad may show between levels and when the "rate the
+            game" row shows.
+          </li>
+          <li>
+            The answer to the birth-year question before signing in. Only "under 13" or "13 and
+            older" is kept, never the year.
+          </li>
+        </ul>
+
+        <h2>Signing in (optional, ages 13 and up)</h2>
+        <p>
+          Players aged 13 and over may sign in with Apple (on iPhone) or Google to keep their
+          progress and get it back on a new phone. Players under 13 don't see the sign-in option,
+          and their progress stays on the phone.
+        </p>
+        <ul>
+          <li>
+            Sign-in uses Google's Firebase Authentication, which keeps an account ID to recognize
+            the account next time.
+          </li>
+          <li>
+            With Google sign-in, the Google account's name and email address are kept too. With Sign
+            in with Apple, the game asks Apple for no name and no email.
+          </li>
+          <li>
+            Deleting an account that signed in with Apple also cancels the sign-in with Apple.
+          </li>
+          <li>
+            The copy of the progress is stored in Google Cloud Firestore, on a server in Israel (Tel
+            Aviv). Only the account owner can read or change it.
+          </li>
+          <li>The game itself doesn't store the name or email, or use them for anything else.</li>
+        </ul>
+
+        <h2>Ads</h2>
+        <p>
+          The game is free and shows ads through Google AdMob: videos the player chooses to watch
+          (to keep going after a wrong word, or for coins), and sometimes an ad between levels.
+          Never during a run.
+        </p>
+        <ul>
+          <li>
+            All ad requests are marked as child-directed, rated G (suitable for all ages), and
+            without interest-based personalization.
+          </li>
+          <li>The game doesn't use the phone's Advertising ID.</li>
+          <li>
+            To show ads and count views and taps, AdMob receives technical information such as the
+            IP address, phone model and operating system, language, and ad-interaction details. See
+            <a href="https://policies.google.com/technologies/partner-sites"
+              >how Google uses information from apps that use its services</a
+            >.
+          </li>
+        </ul>
+
+        <h2>Statistics and problem reports</h2>
+        <p>To improve the game, we see general numbers without knowing who the player is:</p>
+        <ul>
+          <li>
+            Google Analytics for Firebase: which levels were started and completed, stars, mistakes,
+            playing time, "keep going" after a wrong word, ads shown, and technical details such as
+            phone model, country and language. No advertising ID, no device ID and no ad
+            personalization. The game never sends names, emails or anything typed.
+          </li>
+          <li>
+            Sentry: when the game freezes or crashes, a technical report is sent (phone model, game
+            version, where the problem happened). No name, email, account ID, IP address or phone
+            name.
+          </li>
+        </ul>
+
+        <h2>What the game does not do</h2>
+        <ul>
+          <li>No chat, no other players, and no user-written content.</li>
+          <li>No location, camera, microphone or contacts.</li>
+          <li>
+            No sale or sharing of data with others, apart from the services described here (Google
+            and Sentry).
+          </li>
+          <li>No real-money purchases in this version.</li>
+          <li>Rating the game in the store gives no coins or any other reward.</li>
+        </ul>
+
+        <h2 id="delete-en">Deleting data</h2>
+        <ul>
+          <li>
+            In the game: Settings → Saving progress → "Delete account". The account and its saved
+            copy are deleted right away. The progress on the phone stays.
+          </li>
+          <li>
+            Without the game: email
+            <a href="mailto:haphilonigames@gmail.com">haphilonigames@gmail.com</a> from the
+            account's email address, and we'll delete it within 30 days.
+          </li>
+          <li>Uninstalling the game deletes everything kept on the phone.</li>
+        </ul>
+
+        <h2>Parents</h2>
+        <p>
+          Children under 13 play without an account, and the game doesn't collect personal
+          information from them. If you believe your child signed in anyway, email us and we'll
+          delete the account.
+        </p>
+
+        <h2>Changes and contact</h2>
+        <p>
+          If this policy changes, the new version will appear here with a new date. Questions:
+          <a href="mailto:haphilonigames@gmail.com">haphilonigames@gmail.com</a>
+        </p>
+      </section>
+    </main>
+  </body>
+</html>
